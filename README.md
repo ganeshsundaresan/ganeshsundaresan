@@ -53,7 +53,7 @@ I build production data platforms and agentic AI systems — and lead the offsho
 - **[Community Intelligence](https://github.com/ganeshsundaresan/community-intelligence)** `TypeScript` · **[Live product](https://app-production-1b908d34.up.railway.app)** — multi-tenant AI community intelligence platform: monitors public communities, extracts questions and buying intent, auto-discovers competitors, and drafts knowledge- or web-grounded replies with human review.
 - **GTA6 Stream Radar** `Python` · **Private** — consent-gated local stream radar: Twitch/Kick discovery, 16:9 stills and MP4 clips with loopback audio, Whisper subtitles, and a web control room.
 - **[Managing Maya](https://github.com/ganeshsundaresan/Emotional_regulation_Beat_Modules_App)** `HTML/CSS/JS` · **[Play](https://agile-reef-lhevma0-ganesh-sundaresans-projects.vercel.app)** — an emotional-regulation game for schools: three standalone scenarios built with Canvas, playable directly in the browser.
-- **Accretia** `TypeScript` · **Private client build** — luxury fragrance storefront with checkout, PDF invoices, live tracking and a WhatsApp/Messenger concierge.
+- **Accretia** `TypeScript` · **Private client build** — luxury fragrance storefront with checkout, PDF invoices, live tracking and a concierge workflow.
 
 ### 🧠 AI Agents & LLM Orchestration
 - **[Meeting-video-to-action-item](https://github.com/GaneshSDM/Meeting-video-to-action-item)** `TypeScript` — End-to-end pipeline turning meeting recordings into structured action items, auto-delivered to calendars and chat. Video → audio → transcription → LLM extraction → Calendar/Teams/WhatsApp.
