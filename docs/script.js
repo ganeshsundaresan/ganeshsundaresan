@@ -36,11 +36,11 @@
 
   // Role cycling / typing
   const roles = [
-    "Data Engineer",
+    "AI Product Engineer",
+    "Senior Data Engineer",
     "Analytics Engineer",
-    "BI & Insights",
     "Agentic AI Lead",
-    "Data Quality Builder",
+    "Data Platform Lead",
   ];
   const typedEl = document.getElementById("typed-role");
 

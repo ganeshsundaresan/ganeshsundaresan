@@ -225,6 +225,16 @@ main,
   width: 100%;
 }
 
+.hero-avatar {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid rgba(255, 255, 255, 0.82);
+  box-shadow: var(--shadow);
+  margin: 0 0 1.5rem;
+}
+
 .hero-kicker {
   font-size: 0.92rem;
   font-weight: 500;
@@ -432,7 +442,7 @@ main,
   margin: 0;
   padding: 0;
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 1rem;
 }
 
@@ -555,11 +565,24 @@ main,
   transition: border-color 0.3s var(--ease), background 0.3s var(--ease), transform 0.35s var(--ease);
 }
 
+.project-card.is-featured {
+  border-color: rgba(14, 124, 123, 0.28);
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.82), rgba(226, 236, 236, 0.58));
+  box-shadow: var(--shadow);
+}
+
 .project-card:hover,
 .project-card:focus-within {
   border-color: rgba(14, 124, 123, 0.35);
   background: rgba(255, 255, 255, 0.72);
   transform: translateY(-4px);
+}
+
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.1rem;
 }
 
 .project-top {
@@ -595,6 +618,11 @@ main,
   background: var(--teal-glow);
   padding: 0.28rem 0.55rem;
   border-radius: 6px;
+}
+
+.lang.is-live {
+  color: #fff;
+  background: var(--teal);
 }
 
 .project-card p {
